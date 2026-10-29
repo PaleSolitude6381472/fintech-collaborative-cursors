@@ -1,0 +1,19 @@
+# fintech-collaborative-cursors
+
+> A typed payment editor example with realtime cursors, audit events, and a risk decision.
+
+## What this repository proves
+
+User outcome: Shows an agent-friendly payment collaboration workflow with an explicit review decision.
+Use case: payment editor
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.request("/v1/realtime/publish", "POST"`
+
+Infrai capabilities used: realtime.channel.create, realtime.token.issue, realtime.publish, realtime.presence.get, auth.session.verify
+Runnable entry points: `src/main.ts`
+Verification sources: `src/decision.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
